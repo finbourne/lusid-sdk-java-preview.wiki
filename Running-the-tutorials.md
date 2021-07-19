@@ -1,4 +1,4 @@
-We have provided a set of examples within the [repository](https://github.com/finbourne/lusid-sdk-java-preview/tree/master/sdk/src/test/java/com/finbourne/lusid/tutorials) that demonstrate how to call the LUSID API. The full tutorial series can be found at https://www.lusid.com/app/resources/tutorials.
+We have provided a set of examples within the [repository](https://github.com/finbourne/lusid-sdk-java-preview/tree/master/sdk/src/test/tutorial/java/com/finbourne/lusid/tutorials) that demonstrate how to call the LUSID API. The full tutorial series can be found at https://www.lusid.com/app/resources/tutorials.
 
 ## Running the Tutorials
 
